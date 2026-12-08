@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101722"><title>1DM Web Pro</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{color-scheme:dark;--bg:#101722;--panel:#1b2635;--muted:#9eafc3;--green:#25d69a;--line:#344458}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f8fc;font:15px system-ui,Arial}
+.wrap{max-width:980px;margin:auto;padding:22px}.top{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.logo{width:48px;height:48px;border-radius:15px;background:#163d35;display:grid;place-items:center;font-size:26px}
+h1{font-size:22px;margin:0}small,.muted{color:var(--muted)}.layout{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:18px;min-width:0}
+h2{font-size:17px;margin:0 0 14px}.field{display:flex;gap:8px}
+input{width:100%;min-width:0;padding:13px;border-radius:10px;border:1px solid var(--line);background:#111b28;color:white}
+button,.btn{border:0;border-radius:10px;padding:12px 15px;background:var(--green);color:#06251b;font-weight:700;cursor:pointer}
+button.secondary{background:#2b394b;color:#fff}.field button{white-space:nowrap}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.item{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.item:last-child{border:0}.item a{color:var(--green)}.tag{font-size:12px;color:var(--muted)}
+.progress{height:7px;background:#354356;border-radius:9px;overflow:hidden;margin-top:9px}.bar{height:100%;width:0;background:var(--green)}
+#empty{text-align:center;padding:25px;color:var(--muted)}video{width:100%;max-height:300px;background:#05080c;border-radius:12px;margin-top:12px}
+@media(max-width:700px){.layout{grid-template-columns:1fr}.wrap{padding:15px}.field{flex-direction:column}.field button{width:100%}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><div class="logo">⬇</div><div><h1>1DM Web Pro</h1><small>Download dashboard · Mobile & Desktop</small></div></header>
+<section class="card">
+<h2>＋ Add a download</h2>
+<div class="field"><input id="url" type="url" placeholder="Paste a direct video or file URL (https://…)"><button id="add">Add URL</button></div>
+<div class="actions"><button class="secondary" id="paste">Paste from clipboard</button><button class="secondary" id="clear">Clear history</button></div>
+<p class="tag" id="status">Use a direct media/file URL. A webpage URL is not necessarily a downloadable video.</p>
+</section>
+<div class="layout" style="margin-top:16px">
+<section class="card"><h2>▶ Preview</h2><div class="muted" id="previewNote">No direct video selected.</div><video id="preview" controls playsinline hidden></video></section>
+<section class="card"><h2>⬇ Downloads</h2><div id="downloads"><div id="empty">Your download list is empty.</div></div></section>
+</div>
+<section class="card" style="margin-top:16px"><h2>Browser detection</h2>
+<p class="muted">To detect ordinary video elements on desktop websites, install the companion Chromium extension from the project’s <code>extension</code> folder. Mobile browsers have limited extension support.</p>
+<div class="actions"><button class="secondary" id="installHelp">How to connect extension</button></div>
+</section>
+</main>
+<script src="app.js"></script></body></html>
