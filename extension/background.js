@@ -1,1 +1,0 @@
-chrome.runtime.onInstalled.addListener(()=>console.log('1DM Web Pro detector ready'));
