@@ -1,0 +1,5 @@
+{
+  "name":"1dm-web-pro-backend","version":"1.1.0","private":true,
+  "scripts":{"start":"node server.js"},
+  "dependencies":{"cors":"^2.8.5","express":"^4.21.2","ipaddr.js":"^2.2.0"}
+}
