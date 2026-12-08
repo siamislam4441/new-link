@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>1DM Web Pro</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#edf3ff;font:16px system-ui,Arial}
+main{max-width:820px;margin:auto;padding:28px 16px}h1{font-size:32px;margin:0}
+.panel{background:#141f33;border:1px solid #2b3b55;border-radius:16px;padding:18px;margin-top:18px}
+p,.muted{color:#adbad0}.muted{font-size:14px}label{display:block;margin:12px 0 7px}
+input{width:100%;padding:14px;border-radius:10px;border:1px solid #435574;background:#0b1628;color:white;font-size:16px}
+button{border:0;border-radius:10px;padding:13px 18px;background:#4e8cff;color:white;font-weight:700;font-size:16px;cursor:pointer;margin-top:12px}
+button:disabled{opacity:.5;cursor:wait}.status{margin-top:12px;overflow-wrap:anywhere}.ok{color:#76e0a3}.bad{color:#ff9b9b}
+progress{width:100%;height:18px;margin-top:12px}code{overflow-wrap:anywhere}
+</style></head>
+<body><main>
+<h1>1DM Web Pro</h1><p class="muted">অনুমতিপ্রাপ্ত সরাসরি ভিডিও ও অডিও ফাইল ডাউনলোড</p>
+<section class="panel">
+<strong>Backend:</strong> <span id="backendStatus">পরীক্ষা হচ্ছে…</span>
+</section>
+<section class="panel">
+<h2>ভিডিও লিংক পেস্ট করো</h2>
+<label for="url">সরাসরি MP4 / WebM / MP3 ফাইলের URL</label>
+<input id="url" type="url" placeholder="https://example.com/video.mp4" autocomplete="url">
+<button id="download">ডাউনলোড শুরু</button>
+<progress id="progress" value="0" max="100" hidden></progress>
+<div id="message" class="status" aria-live="polite"></div>
+<p class="muted">এই সংস্করণ সরাসরি মিডিয়া ফাইল URL সমর্থন করে। কোনো ওয়েবপেজ URL, DRM, লগইন/পেইওয়াল সুরক্ষিত ভিডিও, বা HLS/DASH স্ট্রিম নয়। শুধু নিজের বা ডাউনলোডের অনুমতি আছে এমন ফাইল ব্যবহার করো। সর্বোচ্চ ফাইল সাইজ ২০০ MB।</p>
+</section>
+<section class="panel"><h3>কাজ না করলে</h3><p class="muted">লিংকটি সত্যিকারের .mp4/.webm/.mp3 ফাইল কি না দেখো। কিছু হোস্ট ডাউনলোড নিষিদ্ধ করে বা অন্য সুরক্ষা ব্যবহার করে।</p></section>
+</main><script src="./app.js"></script></body></html>
