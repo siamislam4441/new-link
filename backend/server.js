@@ -1,5 +1,20 @@
-const express=require('express');
-const app=express();
-app.disable('x-powered-by');
-app.get('/api/health',(req,res)=>res.json({ok:true,name:'1DM Web Pro API',note:'No arbitrary URL proxy is provided.'}));
-app.listen(3000,()=>console.log('1DM Web Pro API listening on http://localhost:3000'));
+
+const express = require("express");
+const app = express();
+
+app.get("/", (req, res) => {
+  res.send("1DM Web Pro Backend is running!");
+});
+
+app.get("/api/health", (req, res) => {
+  res.json({
+    ok: true,
+    name: "1DM Web Pro API"
+  });
+});
+
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log("Backend running on port " + PORT);
+});
